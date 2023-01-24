@@ -12,6 +12,7 @@
 ![product page](https://user-images.githubusercontent.com/105009371/214419968-7d45b7ce-aada-4b95-97e3-b5996554b659.png)
 
 
-
 ## Cart Page
+![checkout cart](https://user-images.githubusercontent.com/105009371/214421701-e4767ea4-56ff-4233-8578-af2399114b58.png)
+
 
