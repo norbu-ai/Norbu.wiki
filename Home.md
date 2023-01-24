@@ -3,7 +3,7 @@
 ### **Features**: 
 * Product CRUDs
 * Reviews CRUDs
-* ShoppingCart CRUDs
+* Cart CRUDs
 
 ### **Bonus Features**: 
 * Search - by keyword 
