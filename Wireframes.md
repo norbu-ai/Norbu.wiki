@@ -8,8 +8,8 @@
 ![signup login modal](https://user-images.githubusercontent.com/105009371/214413970-4247f366-d24f-4416-b60c-0cd06862304f.png)
 
 
-
 ## Product Page
+![product page](https://user-images.githubusercontent.com/105009371/214419968-7d45b7ce-aada-4b95-97e3-b5996554b659.png)
 
 
 
