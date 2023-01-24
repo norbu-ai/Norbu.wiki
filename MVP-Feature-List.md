@@ -33,6 +33,7 @@
 ## 5. Favorites
 
 * Logged in users can save product listings to their favorites.
+* Logged in users can remove a product from their favorites.
 
 ## 6. (Bonus Feature): Search 
 
